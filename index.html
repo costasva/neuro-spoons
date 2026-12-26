@@ -46,7 +46,10 @@
   button.secondary:hover { background: #fff; }
   button:focus-visible { outline: 3px solid var(--frame); outline-offset: 3px; }
   #status { min-height: 1.5em; margin: 8px 0 0; font-size: 14px; text-align: center; }
+  footer { max-width: 1160px; margin: 0 auto; padding: 0 24px 32px; font-size: 13px; color: var(--soft); }
+  footer a { color: var(--ink); }
   @media (max-width: 800px) {
+    footer { padding: 0 16px 28px; }
     main { grid-template-columns: minmax(0, 1fr); gap: 28px; padding: 24px 16px; }
     .preview { position: static; }
   }
@@ -70,6 +73,10 @@
     <p id="status" role="status"></p>
   </section>
 </main>
+<footer>
+  Inspired by “The Neurodivergent Spoon Drawer” by <a href="https://neurodivergentinsights.com/">Neurodivergent Insights</a>,
+  adapted from <a href="https://musingsofanaspie.com/2014/10/15/conserving-spoons/">Musings of an Aspie</a>.
+</footer>
 <script>
 // Starting spoon counts match the original graphic.
 const CATEGORIES = [
